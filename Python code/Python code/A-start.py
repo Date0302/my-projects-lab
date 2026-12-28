@@ -226,4 +226,17 @@ class AStarVisualization:
                     color = "purple"
                 elif node in self.closed_list:
                     color = "lightblue"
-                elif node in self.open_list
+                elif node in self.open_list:
+                    color = "yellow"
+                else:
+                    color = "white"
+
+                self.canvas.create_rectangle(
+                    x1, y1, x2, y2, fill=color, outline="gray"
+                )
+
+
+if __name__ == "__main__":
+    root = tk.Tk()
+    app = AStarVisualization(root)
+    root.mainloop()
