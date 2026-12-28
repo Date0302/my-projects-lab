@@ -1,4 +1,10 @@
-# README
+# Cloud Engineering Portfolio
+
+**AWS-certified cloud engineer focused on serverless architecture, security automation, and cost-aware GenAI systems.**
+
+Computer Science student (Class of 2027) · PMP · Interested in cloud engineering and pre-sales / solutions engineering roles
+
+[Featured Projects](#-featured-projects) · [Architecture Gallery](#-architecture-gallery) · [Quick Start](#-quick-start)
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
@@ -7,7 +13,8 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Last_Commit-Aug_2026-green" alt="Last Commit">
+  <img src="https://img.shields.io/github/last-commit/Date0302/my-projects-lab" alt="Last Commit">
+  <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
 
 #### 🌐 Language / 言語 / 语言
@@ -18,7 +25,7 @@
 
 | Metric | Value |
 |:----:|:----:|
-| 🏗️ **Production-grade AWS Projects** | **3** |
+| 🏗️ **End-to-End AWS Projects** | **3** |
 | 🧩 **AWS Services Used** | **15+** |
 | 📐 **Architecture Design Docs** | **10+** |
 | ⚡ **Serverless Lambda Functions** | **8** |
@@ -133,11 +140,11 @@ CloudTrail → S3 (KMS Encrypted)
 
 | Project | Description | Tech Points |
 |:----:|:----:|:------:|
-| A\* Pathfinding | Classic heuristic search algorithm | Heuristic search, path optimization |
-| K-Means Clustering | Unsupervised ML clustering | Centroid clustering, unsupervised learning |
-| Fuzzy Inference System | Fuzzy logic inference engine | Membership functions, rule-based reasoning |
-| VGG-16 | CNN image classification model | Deep learning, transfer learning |
-| Web Crawler | Web data scraping and extraction | HTTP requests, HTML parsing |
+| [A\* Pathfinding](./Python%20code/Python%20code/A-start.py) | Classic heuristic search algorithm | Heuristic search, path optimization |
+| [K-Means Clustering](./Python%20code/Python%20code/K-means.py) | Unsupervised ML clustering | Centroid clustering, unsupervised learning |
+| [Fuzzy Inference System](./Python%20code/Python%20code/Fuzzy_Inference.py) | Fuzzy logic inference engine | Membership functions, rule-based reasoning |
+| [VGG-16](./Python%20code/Python%20code/VGG-16.py) | CNN image classification model | Deep learning, transfer learning |
+| [Web Crawler](./Python%20code/Python%20code/Web%20Crawler.py) | Web data scraping and extraction | HTTP requests, HTML parsing |
 
 ## 🛠️ Tech Stack
 
@@ -153,12 +160,12 @@ CloudTrail → S3 (KMS Encrypted)
 
 Future plans:
 
-Terraform / AWS CDK — Infrastructure as Code for all projects
-Amazon EKS — Kubernetes container orchestration
-Multi-Account Landing Zone — Enterprise-grade AWS Organization architecture
-CI/CD Enhancement — Complete automated testing and deployment pipeline
-AI Agent — Autonomous AI agent with tool-calling capabilities
-Observability Suite — X-Ray + CloudWatch unified monitoring
+- [ ] Terraform / AWS CDK — Infrastructure as Code for all projects
+- [ ] Amazon EKS — Kubernetes container orchestration
+- [ ] Multi-Account Landing Zone — Enterprise-grade AWS Organization architecture
+- [ ] CI/CD Enhancement — Complete automated testing and deployment pipeline
+- [ ] AI Agent — Autonomous AI agent with tool-calling capabilities
+- [ ] Observability Suite — X-Ray + CloudWatch unified monitoring
 
 ## 📁 Project Structure
 
@@ -198,6 +205,8 @@ Feel free to reach out about cloud architecture, security, and AI opportunities.
 - 🔗 **GitHub**: [Date0302](https://github.com/Date0302)
 
 Issues and Pull Requests are welcome! 🙌
+
+If this portfolio helps you learn AWS architecture or prepare for cloud interviews, consider giving it a ⭐ — it helps more people discover the projects.
 
 ## 📄 License
 
