@@ -15,22 +15,6 @@ Computer Science student (Class of 2027) · PMP · Interested in cloud engineeri
   <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
 
-<table>
-<tr>
-<td align="center">
-<b>GenAI Document Assistant</b><br>
-<img src="assets/genai.png" width="320">
-</td>
-<td align="center">
-<b>Image Processing System</b><br>
-<img src="assets/image-processing.png" width="320">
-</td>
-<td align="center">
-<b>Security Audit Platform</b><br>
-<img src="assets/security-platform.png" width="320">
-</td>
-</tr>
-</table>
 
 ## 🆕 What's New
 
