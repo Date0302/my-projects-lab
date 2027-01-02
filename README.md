@@ -4,7 +4,7 @@
 
 Computer Science student (Class of 2027) · PMP · Interested in cloud engineering and pre-sales / solutions engineering roles
 
-[Featured Projects](#-featured-projects) · [Architecture Gallery](#-architecture-gallery) · [Quick Start](#-quick-start) · [What's New](#-whats-new)
+[Featured Projects](#featured-projects) · [Architecture Gallery](#architecture-gallery) · [Quick Start](#quick-start) · [What's New](#whats-new)
 
 <p align="center">
   <a href="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml"><img src="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline"></a>
@@ -15,6 +15,8 @@ Computer Science student (Class of 2027) · PMP · Interested in cloud engineeri
   <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
 
+
+<a id="whats-new"></a>
 
 ## 🆕 What's New
 
@@ -56,7 +58,9 @@ This repository showcases practical cloud engineering capabilities — not just 
 | [Cost-Aware GenAI Document Assistant](./AWS%20Project/Cost-Aware%20GenAI%20Document%20Assistant/README.md) | Document Q&A without paying full LLM cost for every query | S3 + SQS + Lambda + Bedrock RAG | Cost-aware routing: vector search vs. direct LLM call | Architecture diagram, IAM design |
 | [Serverless Image Processing System](./AWS%20Project/Images%20Processing%20Project/README.md) | Automatic thumbnails and metadata after user uploads | Cognito + presigned URL + S3 + SQS + Lambda + DynamoDB | Async pipeline over synchronous processing | CI-tested image service |
 | [Security Incident Automation & Compliance Audit Platform](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md) | Centralized security log analysis and automated response | CloudTrail + KMS + EventBridge + Step Functions + Athena | Auditability and least privilege over convenience | IAM policies, audit queries |
-| [Algorithms & Data Science](#-algorithms--data-science) | Classic algorithm and ML implementations | Python | Readable implementations over frameworks | Runnable source code |
+| [Algorithms & Data Science](#algorithms) | Classic algorithm and ML implementations | Python | Readable implementations over frameworks | Runnable source code |
+
+<a id="featured-projects"></a>
 
 ## 🏆 Featured Projects
 
@@ -130,6 +134,8 @@ CloudTrail → S3 (KMS Encrypted)
 
 ➡️ **[Learn More →](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md)**
 
+<a id="architecture-gallery"></a>
+
 ## 🖼️ Architecture Gallery
 
 <table>
@@ -148,6 +154,8 @@ CloudTrail → S3 (KMS Encrypted)
 </td>
 </tr>
 </table>
+
+<a id="algorithms"></a>
 
 ## 🐍 Algorithms & Data Science
 
@@ -196,6 +204,8 @@ my-projects-lab/
 ├── SECURITY.md
 └── README.md
 ```
+
+<a id="quick-start"></a>
 
 ## 🚀 Quick Start
 
