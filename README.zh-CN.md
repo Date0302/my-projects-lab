@@ -4,7 +4,7 @@
 
 计算机科学专业学生（2027 届）· PMP · 关注云工程与售前 / 解决方案工程方向
 
-[精选项目](#-精选项目) · [架构图一览](#-架构图一览) · [快速开始](#-快速开始) · [最新动态](#-最新动态)
+[精选项目](#featured-projects) · [架构图一览](#architecture-gallery) · [快速开始](#quick-start) · [最新动态](#whats-new)
 
 <p align="center">
   <a href="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml"><img src="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline"></a>
@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
 
+
+<a id="whats-new"></a>
 
 ## 🆕 最新动态
 
@@ -56,7 +58,9 @@
 | [成本感知型 GenAI 文档助手](./AWS%20Project/Cost-Aware%20GenAI%20Document%20Assistant/README.md) | 文档问答，无需为每次查询支付完整的 LLM 成本 | S3 + SQS + Lambda + Bedrock RAG | 成本感知路由：向量搜索 vs. 直接调用 LLM | 架构图、IAM 设计 |
 | [无服务器图像处理系统](./AWS%20Project/Images%20Processing%20Project/README.md) | 用户上传后自动生成缩略图与元数据 | Cognito + 预签名 URL + S3 + SQS + Lambda + DynamoDB | 异步流水线优先于同步处理 | 经 CI 测试的图像服务 |
 | [安全事件自动化与合规审计平台](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md) | 集中式安全日志分析与自动化响应 | CloudTrail + KMS + EventBridge + Step Functions + Athena | 可审计性与最小权限优先于便利性 | IAM 策略、审计查询 |
-| [算法与数据科学](#-算法与数据科学) | 经典算法与机器学习实现 | Python | 可读性优先于框架 | 可运行的源代码 |
+| [算法与数据科学](#algorithms) | 经典算法与机器学习实现 | Python | 可读性优先于框架 | 可运行的源代码 |
+
+<a id="featured-projects"></a>
 
 ## 🏆 精选项目
 
@@ -130,6 +134,8 @@ CloudTrail → S3（KMS 加密）
 
 ➡️ **[了解更多 →](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md)**
 
+<a id="architecture-gallery"></a>
+
 ## 🖼️ 架构图一览
 
 <table>
@@ -148,6 +154,8 @@ CloudTrail → S3（KMS 加密）
 </td>
 </tr>
 </table>
+
+<a id="algorithms"></a>
 
 ## 🐍 算法与数据科学
 
@@ -196,6 +204,8 @@ my-projects-lab/
 ├── SECURITY.md
 └── README.md
 ```
+
+<a id="quick-start"></a>
 
 ## 🚀 快速开始
 

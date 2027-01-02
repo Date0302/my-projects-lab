@@ -4,7 +4,7 @@
 
 コンピュータサイエンス専攻の学生（2027 年卒業予定）· PMP · クラウドエンジニアリングとプリセールス / ソリューションエンジニアリングに関心
 
-[注目プロジェクト](#-注目プロジェクト) · [アーキテクチャ図一覧](#-アーキテクチャ図一覧) · [クイックスタート](#-クイックスタート) · [最新情報](#-最新情報)
+[注目プロジェクト](#featured-projects) · [アーキテクチャ図一覧](#architecture-gallery) · [クイックスタート](#quick-start) · [最新情報](#whats-new)
 
 <p align="center">
   <a href="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml"><img src="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline"></a>
@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
 
+
+<a id="whats-new"></a>
 
 ## 🆕 最新情報
 
@@ -56,7 +58,9 @@
 | [コスト考慮型 GenAI ドキュメントアシスタント](./AWS%20Project/Cost-Aware%20GenAI%20Document%20Assistant/README.md) | クエリごとに LLM の全コストを払わずにドキュメント QA を実現 | S3 + SQS + Lambda + Bedrock RAG | コスト考慮型ルーティング：ベクトル検索 vs. 直接 LLM 呼び出し | アーキテクチャ図、IAM 設計 |
 | [サーバーレス画像処理システム](./AWS%20Project/Images%20Processing%20Project/README.md) | ユーザーのアップロード後にサムネイルとメタデータを自動生成 | Cognito + 署名付き URL + S3 + SQS + Lambda + DynamoDB | 同期処理より非同期パイプラインを優先 | CI でテスト済みの画像サービス |
 | [セキュリティインシデント自動化 & コンプライアンス監査プラットフォーム](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md) | セキュリティログの集中分析と自動対応 | CloudTrail + KMS + EventBridge + Step Functions + Athena | 利便性より監査可能性と最小権限を優先 | IAM ポリシー、監査クエリ |
-| [アルゴリズム & データサイエンス](#-アルゴリズム--データサイエンス) | 古典的アルゴリズムと ML の実装 | Python | フレームワークより可読性を優先 | 実行可能なソースコード |
+| [アルゴリズム & データサイエンス](#algorithms) | 古典的アルゴリズムと ML の実装 | Python | フレームワークより可読性を優先 | 実行可能なソースコード |
+
+<a id="featured-projects"></a>
 
 ## 🏆 注目プロジェクト
 
@@ -130,6 +134,8 @@ CloudTrail → S3（KMS 暗号化）
 
 ➡️ **[詳しく見る →](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md)**
 
+<a id="architecture-gallery"></a>
+
 ## 🖼️ アーキテクチャ図一覧
 
 <table>
@@ -148,6 +154,8 @@ CloudTrail → S3（KMS 暗号化）
 </td>
 </tr>
 </table>
+
+<a id="algorithms"></a>
 
 ## 🐍 アルゴリズム & データサイエンス
 
@@ -196,6 +204,8 @@ my-projects-lab/
 ├── SECURITY.md
 └── README.md
 ```
+
+<a id="quick-start"></a>
 
 ## 🚀 クイックスタート
 
