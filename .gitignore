@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# AWS / deployment artifacts
+.aws-sam/
+cdk.out/
+*.zip
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+
+# Secrets and local config
+.env
+*.pem
+credentials
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
