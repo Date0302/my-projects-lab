@@ -4,18 +4,38 @@
 
 Computer Science student (Class of 2027) · PMP · Interested in cloud engineering and pre-sales / solutions engineering roles
 
-[Featured Projects](#-featured-projects) · [Architecture Gallery](#-architecture-gallery) · [Quick Start](#-quick-start)
+[Featured Projects](#-featured-projects) · [Architecture Gallery](#-architecture-gallery) · [Quick Start](#-quick-start) · [What's New](#-whats-new)
 
 <p align="center">
+  <a href="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml"><img src="https://github.com/Date0302/my-projects-lab/actions/workflows/ci.yml/badge.svg" alt="CI Pipeline"></a>
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
   <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/AWS-Serverless-orange?logo=amazon-aws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/github/last-commit/Date0302/my-projects-lab" alt="Last Commit">
   <img src="https://img.shields.io/github/stars/Date0302/my-projects-lab?style=social" alt="GitHub stars">
 </p>
+
+<table>
+<tr>
+<td align="center">
+<b>GenAI Document Assistant</b><br>
+<img src="assets/genai.png" width="320">
+</td>
+<td align="center">
+<b>Image Processing System</b><br>
+<img src="assets/image-processing.png" width="320">
+</td>
+<td align="center">
+<b>Security Audit Platform</b><br>
+<img src="assets/security-platform.png" width="320">
+</td>
+</tr>
+</table>
+
+## 🆕 What's New
+
+- **2027-01** — CI Pipeline repaired and green; repository Topics, description, and pinning completed.
+- **2026-12** — README repositioned as a cloud engineering portfolio; contributing guide added; A\* visualization fixed and verified runnable.
 
 #### 🌐 Language / 言語 / 语言
 
@@ -44,6 +64,15 @@ This repository showcases practical cloud engineering capabilities — not just 
 |:-----------:|:----------:|:---------:|
 | ✓ Monitoring Config | ✓ Security Design | ✓ Sample Data |
 | ✓ Project Management Plan | ✓ Multilingual Docs | ✓ Troubleshooting Guide |
+
+## 🗂️ Project Index
+
+| Project | Problem it solves | Core architecture | Key trade-off | Evidence |
+|---|---|---|---|---|
+| [Cost-Aware GenAI Document Assistant](./AWS%20Project/Cost-Aware%20GenAI%20Document%20Assistant/README.md) | Document Q&A without paying full LLM cost for every query | S3 + SQS + Lambda + Bedrock RAG | Cost-aware routing: vector search vs. direct LLM call | Architecture diagram, IAM design |
+| [Serverless Image Processing System](./AWS%20Project/Images%20Processing%20Project/README.md) | Automatic thumbnails and metadata after user uploads | Cognito + presigned URL + S3 + SQS + Lambda + DynamoDB | Async pipeline over synchronous processing | CI-tested image service |
+| [Security Incident Automation & Compliance Audit Platform](./AWS%20Project/Security%20Incident%20Automation%20%26%20Compliance%20Audit%20Platform%20Project/README.md) | Centralized security log analysis and automated response | CloudTrail + KMS + EventBridge + Step Functions + Athena | Auditability and least privilege over convenience | IAM policies, audit queries |
+| [Algorithms & Data Science](#-algorithms--data-science) | Classic algorithm and ML implementations | Python | Readable implementations over frameworks | Runnable source code |
 
 ## 🏆 Featured Projects
 
@@ -197,6 +226,14 @@ cd my-projects-lab/AWS\ Project/Images\ Processing\ Project/
 ```
 
 Each AWS project includes complete deployment guides, architecture diagrams, and IAM policy templates — deployable directly to your own AWS account.
+
+## 💰 Cost, Security & Cleanup
+
+These are learning and portfolio projects, not production systems. If you deploy them in your own AWS account:
+
+- **Cost**: Serverless components (Lambda, SQS, SNS, EventBridge) cost little when idle, but storage (S3, DynamoDB), KMS keys, CloudTrail, Athena queries, and Bedrock model calls can incur charges. Set a billing alarm before deploying.
+- **Security**: IAM policies follow least privilege; uploads use Cognito-authenticated presigned URLs; security logs are KMS-encrypted. Never commit AWS credentials, account IDs, or personal data — see [SECURITY.md](SECURITY.md).
+- **Cleanup**: After experimenting, delete the stacks/resources you created (S3 buckets and objects, DynamoDB tables, KMS keys scheduled for deletion, CloudTrail trails) and verify in Cost Explorer that nothing keeps billing.
 
 ## 📬 Contact
 
