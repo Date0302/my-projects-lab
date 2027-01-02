@@ -3,10 +3,10 @@ from PIL import Image
 import os
 
 
-def test_create_thumbnail():
+def test_create_thumbnail(tmp_path):
 
-    input_path = "tests/test_input.jpg"
-    output_path = "tests/test_output.jpg"
+    input_path = str(tmp_path / "test_input.jpg")
+    output_path = str(tmp_path / "test_output.jpg")
 
     # 创建测试图片（500x500）
     img = Image.new("RGB", (500, 500), color="red")
@@ -23,7 +23,3 @@ def test_create_thumbnail():
 
     assert thumb.width <= 300
     assert thumb.height <= 300
-
-    # 清理
-    os.remove(input_path)
-    os.remove(output_path)
